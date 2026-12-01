@@ -12,10 +12,9 @@ st.title("🎬 Movie Recommendation System")
 st.write("Explore movies and get recommendations using Content-Based, Collaborative Filtering and Popularity-Based methods.")
 
 # -------------------- DATASET PATHS --------------------
-BASE_PATH = r"C:\Users\admin\Desktop\Tops Technology\Machine Learning\data set\0 Projects\0 Final Projects\Project 9 - Recomendation system streamlit app"
-MOVIES_PATH = BASE_PATH + r"\movies_metadata.csv"
-RATINGS_PATH = BASE_PATH + r"\ratings_small.csv"
-LINKS_PATH = BASE_PATH + r"\links_small.csv"
+MOVIES_PATH = r"\movies_metadata.csv"
+RATINGS_PATH = r"\ratings_small.csv"
+LINKS_PATH = r"\links_small.csv"
 
 PAGES = [
     "Data Collection", "Data Cleaning", "EDA",
